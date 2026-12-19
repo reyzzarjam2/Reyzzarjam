@@ -805,6 +805,7 @@ function Library:CreateWindow(Settings)
         ["dashboard"] = 1,
         ["settings"] = 2
     }
+    local Content
     local InSystemMode = false
     local function ApplyTabGroupVisibility()
         local firstVisibleBtn = nil
@@ -877,7 +878,7 @@ function Library:CreateWindow(Settings)
         InSystemMode = not InSystemMode
         ApplyTabGroupVisibility()
     end)
-    local Content = Instance.new("Frame", MainFrame)
+    Content = Instance.new("Frame", MainFrame)
     Content.Size = UDim2.new(1, -SidebarWidth, 1, -41)
     Content.Position = UDim2.new(0, SidebarWidth, 0, 41)
     Content.BackgroundTransparency = 1
